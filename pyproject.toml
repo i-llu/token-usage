@@ -1,0 +1,20 @@
+[project]
+name = "tokenusage"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aioredis>=2.0.1",
+    "alembic>=1.19.1",
+    "asyncpg>=0.31.0",
+    "bcrypt==4.0.1",
+    "fastapi[standard]>=0.128.8",
+    "passlib==1.7.4",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.15.0",
+    "python-dotenv>=1.2.2",
+    "redis>=8.1.0",
+    "sqlalchemy>=2.0.52",
+    "sqlmodel>=0.0.39",
+]
